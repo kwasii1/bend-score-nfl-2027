@@ -1,0 +1,21 @@
+trait,group,r,lo,hi,p_pos,p_gt_01
+Cornering,skill,0.237,0.063,0.387,0.999,0.937
+Top speed (40),skill,0.177,0.034,0.329,0.995,0.841
+Cut: speed kept,skill,0.103,-0.02,0.239,0.949,0.518
+Cut: entry speed,line,0.086,-0.053,0.238,0.889,0.425
+Braking,skill,0.083,-0.042,0.213,0.905,0.392
+First-second burst,line,0.066,-0.066,0.198,0.837,0.299
+Cut: braking,skill,0.052,-0.074,0.179,0.805,0.224
+Acceleration,skill,0.042,-0.089,0.172,0.742,0.183
+Top speed (40),line,0.032,-0.116,0.174,0.672,0.167
+Cornering,line,0.03,-0.109,0.159,0.669,0.133
+Cut: speed kept,line,0.013,-0.144,0.145,0.566,0.097
+Top speed (drills),skill,0.012,-0.125,0.14,0.572,0.085
+Top speed (drills),line,0.01,-0.13,0.136,0.555,0.078
+Acceleration,line,0.003,-0.145,0.134,0.519,0.075
+Cut: re-acceleration,skill,0.003,-0.136,0.133,0.518,0.068
+Braking,line,-0.001,-0.149,0.129,0.493,0.063
+First-second burst,skill,-0.005,-0.145,0.12,0.469,0.051
+Cut: re-acceleration,line,-0.014,-0.183,0.127,0.43,0.057
+Cut: entry speed,skill,-0.018,-0.157,0.11,0.398,0.037
+Cut: braking,line,-0.06,-0.226,0.082,0.226,0.013

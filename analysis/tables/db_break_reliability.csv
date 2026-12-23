@@ -1,0 +1,5 @@
+trait,drill_consistency,drill_retest45,game,n_game
+burst,0.07,0.13,0.41,66
+t6,0.14,-0.02,0.42,66
+pedal,0.27,0.39,0.75,66
+v_break,0.33,0.35,0.63,66

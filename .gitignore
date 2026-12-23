@@ -1,0 +1,50 @@
+# --- Competition data: the rules forbid republishing it. Download it from Kaggle. ---
+/nfl-big-data-bowl-2027/
+*.parquet
+/analysis/cache/
+
+# Player-by-player tables that repeat competition fields; the code rebuilds them
+/analysis/tables/cornering_scores.csv
+/analysis/tables/pass_rush_players.csv
+/analysis/tables/pass_rush_influence.csv
+/analysis/tables/production_players.csv
+/analysis/tables/production_influence.csv
+
+# --- Secrets and accounts ---
+.env
+.env.*
+kaggle.json
+access_token*
+.kaggle/
+/kaggle_upload/
+
+# --- Early experiments and working notes: not part of the public Kaggle notebook ---
+/analysis/PLAN.md
+/analysis/REVIEW*.md
+/analysis/0[1-6]_*.ipynb
+/analysis/04_associations.py
+/analysis/05_models.py
+/analysis/10b_power_checks.py
+/analysis/14_review_checks.py
+/analysis/17_review2_checks.py
+/analysis/18_review3_checks.py
+/analysis/build_*.py
+/analysis/figures/*.png
+/analysis/bend_work/
+
+# --- Python and notebooks ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- Editors and system files ---
+.vscode/
+.idea/
+.claude/
+/.github/modernize/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

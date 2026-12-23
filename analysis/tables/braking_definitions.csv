@@ -1,0 +1,7 @@
+definition,rel,rel_weight_adj
+p95_cut_drills,0.487,0.282
+cut_brake,0.259,0.217
+p95,0.394,0.16
+speed_lost,0.233,0.124
+p99,0.365,0.104
+cut_brake_max,0.29,0.075

@@ -1,0 +1,5 @@
+a,b,n,r,lo,hi
+corner_best,fast_shuttle,91,0.125,-0.101,0.34
+corner_best,fast_cone,76,0.154,-0.065,0.358
+fast_shuttle,fast_cone,68,0.64,0.487,0.759
+corner_best,"in-game cornering, shuttle time held fixed",58,0.324,0.081,0.557
