@@ -4,6 +4,10 @@ An entry for the [NFL Big Data Bowl 2027](https://www.kaggle.com/competitions/nf
 
 ![A high and a low Bend Score, in a drill and in an NFL game](analysis/figures/final/fig1_what_it_measures.png)
 
+[![Watch the 20-second video](analysis/figures/gallery/gallery_1_title.png)](analysis/figures/gallery/bend_score_20s.mp4)
+
+*Click the image to watch the 20-second video, with sound.*
+
 **Bend Score** measures how hard a player accelerates sideways through turning drills, as a percentile within his position.
 
 ## What we found
@@ -39,6 +43,7 @@ Other library versions shift some numbers slightly. The Figure 4 percentages mov
 | `analysis/*.py` | The same scripts the notebook runs, as separate files |
 | `analysis/tables/` | Summary results |
 | `analysis/figures/final/` | The seven charts and the cover image |
+| `analysis/figures/gallery/` | The 20-second video and three gallery images |
 
 Start with `kinematics.py` for the movement formula, `09a_definition.py` for the score and `15_unseen_players.py` for the held-out test.
 
