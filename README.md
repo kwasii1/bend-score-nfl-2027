@@ -42,4 +42,4 @@ Other library versions shift some numbers slightly. The Figure 4 percentages mov
 
 Start with `kinematics.py` for the movement formula, `09a_definition.py` for the score and `15_unseen_players.py` for the held-out test.
 
-Data: NFL Big Data Bowl 2027, provided by the National Football League through Kaggle.
+The code is under the [MIT License](LICENSE). It does not cover the competition data, which the National Football League provides through Kaggle under its own terms.
